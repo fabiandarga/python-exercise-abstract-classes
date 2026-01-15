@@ -66,7 +66,7 @@ Du sollst eine Klassenhierarchie für geometrische Formen implementieren:
 
 - Kreis:
     - Fläche = π \* radius²
-    - Umfang = 2 _ π _ radius
+    - Umfang = 2 \* π \* radius
 
 - Rechteck:
     - Fläche = länge \* breite
